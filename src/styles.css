@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #f3efe6;
+  --color-surface: #fffdf8;
+  --color-ink: #1c1915;
+  --color-muted: #6e675e;
+  --color-line: #e3dcd0;
+  --color-accent: #9a3412;
+  --color-accent-soft: #f3e6dc;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-display: "Newsreader", Georgia, serif;
+  --radius: 0.75rem;
+}
+
+@layer base {
+  html, body { background: var(--color-bg); color: var(--color-ink); }
+  button:not(:disabled), [role="button"]:not(:disabled) { cursor: pointer; }
+  body { font-family: var(--font-sans); line-height: 1.5; }
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
